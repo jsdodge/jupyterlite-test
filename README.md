@@ -6,7 +6,7 @@ JupyterLite deployed as a static site to GitHub Pages, for use in PHYS 132.
 
 ## ✨ Try it in your browser ✨
 
-➡️ **<https://jsdodge.github.io/jupyterlite-phys132>**
+➡️ **<https://jsdodge.github.io/jupyterlite-test>**
 
 ## Requirements
 
